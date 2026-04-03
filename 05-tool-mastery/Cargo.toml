@@ -1,0 +1,31 @@
+[package]
+name = "kata-05-tool-mastery"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-clippy-fixes"
+path = "exercises/clippy_fixes.rs"
+
+[[bin]]
+name = "sol-clippy-fixes"
+path = "solutions/clippy_fixes.rs"
+
+[[bin]]
+name = "ex-error-handling"
+path = "exercises/error_handling.rs"
+
+[[bin]]
+name = "sol-error-handling"
+path = "solutions/error_handling.rs"
+
+[[bin]]
+name = "ex-debug-detective"
+path = "exercises/debug_detective.rs"
+
+[[bin]]
+name = "sol-debug-detective"
+path = "solutions/debug_detective.rs"

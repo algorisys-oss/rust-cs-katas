@@ -1,0 +1,31 @@
+[package]
+name = "kata-04-functions-program-structure"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-temperature"
+path = "exercises/temperature.rs"
+
+[[bin]]
+name = "sol-temperature"
+path = "solutions/temperature.rs"
+
+[[bin]]
+name = "ex-math-lib"
+path = "exercises/math_lib.rs"
+
+[[bin]]
+name = "sol-math-lib"
+path = "solutions/math_lib.rs"
+
+[[bin]]
+name = "ex-higher-order"
+path = "exercises/higher_order.rs"
+
+[[bin]]
+name = "sol-higher-order"
+path = "solutions/higher_order.rs"

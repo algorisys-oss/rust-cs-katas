@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "kata-harness",
+    "00-how-computers-work",
+    "01-setup-first-program",
+    "02-types-variables-operators",
+    "03-control-flow",
+    "04-functions-program-structure",
+    "05-tool-mastery",
+]

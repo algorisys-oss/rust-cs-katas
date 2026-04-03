@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+**/target/
+
+# Cargo lock is checked in for binary projects
+# but for a workspace of library+binary crates, keep it
+# Cargo.lock
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.pdb
+
+# Binary outputs
+*.exe
+*.o
+*.so
+*.dylib

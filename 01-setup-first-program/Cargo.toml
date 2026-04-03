@@ -1,0 +1,23 @@
+[package]
+name = "kata-01-setup-first-program"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-hello"
+path = "exercises/hello.rs"
+
+[[bin]]
+name = "sol-hello"
+path = "solutions/hello.rs"
+
+[[bin]]
+name = "ex-about-me"
+path = "exercises/about_me.rs"
+
+[[bin]]
+name = "sol-about-me"
+path = "solutions/about_me.rs"

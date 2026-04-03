@@ -1,0 +1,39 @@
+[package]
+name = "kata-03-control-flow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-fizzbuzz"
+path = "exercises/fizzbuzz.rs"
+
+[[bin]]
+name = "sol-fizzbuzz"
+path = "solutions/fizzbuzz.rs"
+
+[[bin]]
+name = "ex-patterns"
+path = "exercises/patterns.rs"
+
+[[bin]]
+name = "sol-patterns"
+path = "solutions/patterns.rs"
+
+[[bin]]
+name = "ex-prime-checker"
+path = "exercises/prime_checker.rs"
+
+[[bin]]
+name = "sol-prime-checker"
+path = "solutions/prime_checker.rs"
+
+[[bin]]
+name = "ex-match-expressions"
+path = "exercises/match_expressions.rs"
+
+[[bin]]
+name = "sol-match-expressions"
+path = "solutions/match_expressions.rs"

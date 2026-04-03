@@ -1,0 +1,31 @@
+[package]
+name = "kata-02-types-variables-operators"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-type-explorer"
+path = "exercises/type_explorer.rs"
+
+[[bin]]
+name = "sol-type-explorer"
+path = "solutions/type_explorer.rs"
+
+[[bin]]
+name = "ex-float-mysteries"
+path = "exercises/float_mysteries.rs"
+
+[[bin]]
+name = "sol-float-mysteries"
+path = "solutions/float_mysteries.rs"
+
+[[bin]]
+name = "ex-bit-operations"
+path = "exercises/bit_operations.rs"
+
+[[bin]]
+name = "sol-bit-operations"
+path = "solutions/bit_operations.rs"

@@ -1,0 +1,23 @@
+[package]
+name = "kata-00-how-computers-work"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-binary-printer"
+path = "exercises/binary_printer.rs"
+
+[[bin]]
+name = "sol-binary-printer"
+path = "solutions/binary_printer.rs"
+
+[[bin]]
+name = "ex-base-converter"
+path = "exercises/base_converter.rs"
+
+[[bin]]
+name = "sol-base-converter"
+path = "solutions/base_converter.rs"

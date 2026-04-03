@@ -1,0 +1,5 @@
+[package]
+name = "kata-harness"
+version = "0.1.0"
+edition = "2021"
+description = "Shared test harness macro for rust-cs-katas"
