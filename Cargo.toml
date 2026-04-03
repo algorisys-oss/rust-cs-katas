@@ -8,4 +8,10 @@ members = [
     "03-control-flow",
     "04-functions-program-structure",
     "05-tool-mastery",
+    "06-build-cli-tools",
+    "07-ownership-borrowing-references",
+    "08-heap-box-smart-pointers",
+    "09-structs-enums-pattern-matching",
+    "10-traits-generics-closures",
+    "11-build-allocator",
 ]

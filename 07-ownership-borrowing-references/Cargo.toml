@@ -1,0 +1,47 @@
+[package]
+name = "kata-07-ownership-borrowing-references"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-ownership"
+path = "exercises/ownership.rs"
+
+[[bin]]
+name = "sol-ownership"
+path = "solutions/ownership.rs"
+
+[[bin]]
+name = "ex-borrowing"
+path = "exercises/borrowing.rs"
+
+[[bin]]
+name = "sol-borrowing"
+path = "solutions/borrowing.rs"
+
+[[bin]]
+name = "ex-slices"
+path = "exercises/slices.rs"
+
+[[bin]]
+name = "sol-slices"
+path = "solutions/slices.rs"
+
+[[bin]]
+name = "ex-strings"
+path = "exercises/strings.rs"
+
+[[bin]]
+name = "sol-strings"
+path = "solutions/strings.rs"
+
+[[bin]]
+name = "ex-lifetimes"
+path = "exercises/lifetimes.rs"
+
+[[bin]]
+name = "sol-lifetimes"
+path = "solutions/lifetimes.rs"

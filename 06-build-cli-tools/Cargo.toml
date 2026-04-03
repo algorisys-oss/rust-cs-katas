@@ -1,0 +1,39 @@
+[package]
+name = "kata-06-build-cli-tools"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-mini-wc"
+path = "exercises/mini_wc.rs"
+
+[[bin]]
+name = "sol-mini-wc"
+path = "solutions/mini_wc.rs"
+
+[[bin]]
+name = "ex-mini-grep"
+path = "exercises/mini_grep.rs"
+
+[[bin]]
+name = "sol-mini-grep"
+path = "solutions/mini_grep.rs"
+
+[[bin]]
+name = "ex-mini-head"
+path = "exercises/mini_head.rs"
+
+[[bin]]
+name = "sol-mini-head"
+path = "solutions/mini_head.rs"
+
+[[bin]]
+name = "ex-mini-uniq"
+path = "exercises/mini_uniq.rs"
+
+[[bin]]
+name = "sol-mini-uniq"
+path = "solutions/mini_uniq.rs"

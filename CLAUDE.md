@@ -67,6 +67,35 @@ Students can run exercises two ways:
 - `cargo run --bin ex-<name> -p kata-<module>` — visual pass/fail output
 - `cargo test -p kata-<module>` — standard cargo test output
 
+## Rust Best Practices References
+This curriculum draws on the teachings, patterns, and best practices of these Rust community authorities. Reference their work in module READMEs and follow their recommended patterns in solutions.
+
+| Person | Expertise | Key Resource |
+|--------|-----------|-------------|
+| **Jon Gjengset** | Advanced Rust (lifetimes, async, unsafe, atomics) | *Crust of Rust* series, *Rust for Rustaceans* |
+| **Steve Klabnik** | Ownership pedagogy, beginner-friendly explanations | *The Rust Programming Language* (The Book) |
+| **Carol Nichols** | Rust community, clear technical writing | *The Rust Programming Language* (co-author) |
+| **Ryan Levick** | Systems programming, Rust for C/C++ developers | Microsoft Rust talks, mental models |
+| **Mara Bos** | Concurrency, synchronization, atomics | *Rust Atomics and Locks* |
+| **Niko Matsakis** | Borrow checker design, type system, async | *Baby Steps* blog, lang team |
+| **Ralf Jung** | Unsafe Rust semantics, formal safety proofs | Miri, Stacked Borrows model |
+| **Alex Crichton** | Build system, tooling, std library | Cargo co-creator |
+| **Aleksey Kladov** (matklad) | IDE tooling, code architecture, Rust patterns | rust-analyzer, *matklad* blog |
+| **Andrew Gallant** (BurntSushi) | Performance, CLI tools, API design | ripgrep, regex crate |
+| **Syrus Akbary** | WebAssembly, runtime systems | Wasmer |
+| **Frank McSherry** | High-performance data systems, zero-copy ownership | Timely/Differential Dataflow |
+| **Carl Lerche** | Async Rust, runtime design, networking | Tokio, mio, tower |
+
+### How to apply in modules
+- **Modules 07-08** (ownership, smart pointers): Follow Steve Klabnik & Carol Nichols' pedagogical approach from The Book; cite Jon Gjengset for advanced lifetime patterns
+- **Module 10** (traits, generics): Reference Aleksey Kladov's blog posts on trait design patterns
+- **Module 11** (allocators): Follow Ralf Jung's guidance on safe/unsafe boundaries
+- **Module 14** (concurrency): Draw heavily on Mara Bos' *Rust Atomics and Locks*
+- **Modules 16-17** (networking, HTTP): Reference Carl Lerche's Tokio patterns
+- **Module 30** (unsafe Rust): Use Ralf Jung's Stacked Borrows model for explanation
+- **Module 31** (macros): Reference Jon Gjengset's macro deep dives
+- **CLI tool modules** (06, 15): Follow Andrew Gallant's CLI design patterns from ripgrep
+
 ## Code Guidelines
 - No magic numbers — use `const` or enums
 - Handle errors with `Result<T, E>` and `?` — no `.unwrap()` in production code

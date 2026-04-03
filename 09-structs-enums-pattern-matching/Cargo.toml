@@ -1,0 +1,31 @@
+[package]
+name = "kata-09-structs-enums-pattern-matching"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-structs"
+path = "exercises/structs.rs"
+
+[[bin]]
+name = "sol-structs"
+path = "solutions/structs.rs"
+
+[[bin]]
+name = "ex-enums-option"
+path = "exercises/enums_option.rs"
+
+[[bin]]
+name = "sol-enums-option"
+path = "solutions/enums_option.rs"
+
+[[bin]]
+name = "ex-pattern-matching"
+path = "exercises/pattern_matching.rs"
+
+[[bin]]
+name = "sol-pattern-matching"
+path = "solutions/pattern_matching.rs"

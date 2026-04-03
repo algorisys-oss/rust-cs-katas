@@ -45,5 +45,47 @@ dependencies = [
 ]
 
 [[package]]
+name = "kata-06-build-cli-tools"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-07-ownership-borrowing-references"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-08-heap-box-smart-pointers"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-09-structs-enums-pattern-matching"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-10-traits-generics-closures"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-11-build-allocator"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
 name = "kata-harness"
 version = "0.1.0"

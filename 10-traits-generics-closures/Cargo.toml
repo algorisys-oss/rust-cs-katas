@@ -1,0 +1,31 @@
+[package]
+name = "kata-10-traits-generics-closures"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-traits"
+path = "exercises/traits.rs"
+
+[[bin]]
+name = "sol-traits"
+path = "solutions/traits.rs"
+
+[[bin]]
+name = "ex-generics"
+path = "exercises/generics.rs"
+
+[[bin]]
+name = "sol-generics"
+path = "solutions/generics.rs"
+
+[[bin]]
+name = "ex-closures-iterators"
+path = "exercises/closures_iterators.rs"
+
+[[bin]]
+name = "sol-closures-iterators"
+path = "solutions/closures_iterators.rs"

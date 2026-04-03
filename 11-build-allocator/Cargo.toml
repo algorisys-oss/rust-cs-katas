@@ -1,0 +1,31 @@
+[package]
+name = "kata-11-build-allocator"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-arena"
+path = "exercises/arena.rs"
+
+[[bin]]
+name = "sol-arena"
+path = "solutions/arena.rs"
+
+[[bin]]
+name = "ex-pool"
+path = "exercises/pool.rs"
+
+[[bin]]
+name = "sol-pool"
+path = "solutions/pool.rs"
+
+[[bin]]
+name = "ex-stack-alloc"
+path = "exercises/stack_alloc.rs"
+
+[[bin]]
+name = "sol-stack-alloc"
+path = "solutions/stack_alloc.rs"
