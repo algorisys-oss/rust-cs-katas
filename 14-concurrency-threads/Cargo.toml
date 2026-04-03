@@ -1,0 +1,31 @@
+[package]
+name = "kata-14-concurrency-threads"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-threads-basics"
+path = "exercises/threads_basics.rs"
+
+[[bin]]
+name = "sol-threads-basics"
+path = "solutions/threads_basics.rs"
+
+[[bin]]
+name = "ex-shared-state"
+path = "exercises/shared_state.rs"
+
+[[bin]]
+name = "sol-shared-state"
+path = "solutions/shared_state.rs"
+
+[[bin]]
+name = "ex-channels"
+path = "exercises/channels.rs"
+
+[[bin]]
+name = "sol-channels"
+path = "solutions/channels.rs"

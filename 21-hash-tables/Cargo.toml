@@ -1,0 +1,31 @@
+[package]
+name = "kata-21-hash-tables"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-hash-table"
+path = "exercises/hash_table.rs"
+
+[[bin]]
+name = "sol-hash-table"
+path = "solutions/hash_table.rs"
+
+[[bin]]
+name = "ex-word-freq"
+path = "exercises/word_freq.rs"
+
+[[bin]]
+name = "sol-word-freq"
+path = "solutions/word_freq.rs"
+
+[[bin]]
+name = "ex-debug-hashtable"
+path = "exercises/debug_hashtable.rs"
+
+[[bin]]
+name = "sol-debug-hashtable"
+path = "solutions/debug_hashtable.rs"

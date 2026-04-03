@@ -1,0 +1,23 @@
+[package]
+name = "kata-17-build-http-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-http-parser-17"
+path = "exercises/http_parser.rs"
+
+[[bin]]
+name = "sol-http-parser-17"
+path = "solutions/http_parser.rs"
+
+[[bin]]
+name = "ex-http-server"
+path = "exercises/http_server.rs"
+
+[[bin]]
+name = "sol-http-server"
+path = "solutions/http_server.rs"

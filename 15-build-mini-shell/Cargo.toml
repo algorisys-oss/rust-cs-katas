@@ -1,0 +1,23 @@
+[package]
+name = "kata-15-build-mini-shell"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-tokenizer"
+path = "exercises/tokenizer.rs"
+
+[[bin]]
+name = "sol-tokenizer"
+path = "solutions/tokenizer.rs"
+
+[[bin]]
+name = "ex-mini-shell"
+path = "exercises/mini_shell.rs"
+
+[[bin]]
+name = "sol-mini-shell"
+path = "solutions/mini_shell.rs"

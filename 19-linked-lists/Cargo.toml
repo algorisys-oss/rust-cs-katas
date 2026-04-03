@@ -1,0 +1,31 @@
+[package]
+name = "kata-19-linked-lists"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-linked-list"
+path = "exercises/linked_list.rs"
+
+[[bin]]
+name = "sol-linked-list"
+path = "solutions/linked_list.rs"
+
+[[bin]]
+name = "ex-lru-cache"
+path = "exercises/lru_cache.rs"
+
+[[bin]]
+name = "sol-lru-cache"
+path = "solutions/lru_cache.rs"
+
+[[bin]]
+name = "ex-debug-list"
+path = "exercises/debug_list.rs"
+
+[[bin]]
+name = "sol-debug-list"
+path = "solutions/debug_list.rs"

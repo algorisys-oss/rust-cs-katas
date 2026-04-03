@@ -1,0 +1,31 @@
+[package]
+name = "kata-16-network-socket-programming"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-protocol"
+path = "exercises/protocol.rs"
+
+[[bin]]
+name = "sol-protocol"
+path = "solutions/protocol.rs"
+
+[[bin]]
+name = "ex-http-parser"
+path = "exercises/http_parser.rs"
+
+[[bin]]
+name = "sol-http-parser"
+path = "solutions/http_parser.rs"
+
+[[bin]]
+name = "ex-echo-server"
+path = "exercises/echo_server.rs"
+
+[[bin]]
+name = "sol-echo-server"
+path = "solutions/echo_server.rs"

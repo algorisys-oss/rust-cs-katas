@@ -1,0 +1,31 @@
+[package]
+name = "kata-23-trees-heaps"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-bst"
+path = "exercises/bst.rs"
+
+[[bin]]
+name = "sol-bst"
+path = "solutions/bst.rs"
+
+[[bin]]
+name = "ex-heap"
+path = "exercises/heap.rs"
+
+[[bin]]
+name = "sol-heap"
+path = "solutions/heap.rs"
+
+[[bin]]
+name = "ex-debug-bst"
+path = "exercises/debug_bst.rs"
+
+[[bin]]
+name = "sol-debug-bst"
+path = "solutions/debug_bst.rs"

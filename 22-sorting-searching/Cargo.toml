@@ -1,0 +1,23 @@
+[package]
+name = "kata-22-sorting-searching"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-sorting"
+path = "exercises/sorting.rs"
+
+[[bin]]
+name = "sol-sorting"
+path = "solutions/sorting.rs"
+
+[[bin]]
+name = "ex-binary-search"
+path = "exercises/binary_search.rs"
+
+[[bin]]
+name = "sol-binary-search"
+path = "solutions/binary_search.rs"

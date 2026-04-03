@@ -1,0 +1,31 @@
+[package]
+name = "kata-13-file-io"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-wc"
+path = "exercises/wc.rs"
+
+[[bin]]
+name = "sol-wc"
+path = "solutions/wc.rs"
+
+[[bin]]
+name = "ex-hexdump"
+path = "exercises/hexdump.rs"
+
+[[bin]]
+name = "sol-hexdump"
+path = "solutions/hexdump.rs"
+
+[[bin]]
+name = "ex-todo-app"
+path = "exercises/todo_app.rs"
+
+[[bin]]
+name = "sol-todo-app"
+path = "solutions/todo_app.rs"

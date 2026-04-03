@@ -87,5 +87,89 @@ dependencies = [
 ]
 
 [[package]]
+name = "kata-12-bytecode-vm"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-13-file-io"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-14-concurrency-threads"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-15-build-mini-shell"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-16-network-socket-programming"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-17-build-http-server"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-18-recursion-algorithmic-thinking"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-19-linked-lists"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-20-stacks-queues"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-21-hash-tables"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-22-sorting-searching"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-23-trees-heaps"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
 name = "kata-harness"
 version = "0.1.0"

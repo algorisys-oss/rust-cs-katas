@@ -1,0 +1,31 @@
+[package]
+name = "kata-20-stacks-queues"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-stack"
+path = "exercises/stack.rs"
+
+[[bin]]
+name = "sol-stack"
+path = "solutions/stack.rs"
+
+[[bin]]
+name = "ex-queue"
+path = "exercises/queue.rs"
+
+[[bin]]
+name = "sol-queue"
+path = "solutions/queue.rs"
+
+[[bin]]
+name = "ex-expression-eval"
+path = "exercises/expression_eval.rs"
+
+[[bin]]
+name = "sol-expression-eval"
+path = "solutions/expression_eval.rs"

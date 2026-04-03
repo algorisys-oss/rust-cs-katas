@@ -1,0 +1,47 @@
+[package]
+name = "kata-18-recursion-algorithmic-thinking"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-factorial"
+path = "exercises/factorial.rs"
+
+[[bin]]
+name = "sol-factorial"
+path = "solutions/factorial.rs"
+
+[[bin]]
+name = "ex-fibonacci"
+path = "exercises/fibonacci.rs"
+
+[[bin]]
+name = "sol-fibonacci"
+path = "solutions/fibonacci.rs"
+
+[[bin]]
+name = "ex-power"
+path = "exercises/power.rs"
+
+[[bin]]
+name = "sol-power"
+path = "solutions/power.rs"
+
+[[bin]]
+name = "ex-hanoi"
+path = "exercises/hanoi.rs"
+
+[[bin]]
+name = "sol-hanoi"
+path = "solutions/hanoi.rs"
+
+[[bin]]
+name = "ex-recursive-strings"
+path = "exercises/recursive_strings.rs"
+
+[[bin]]
+name = "sol-recursive-strings"
+path = "solutions/recursive_strings.rs"

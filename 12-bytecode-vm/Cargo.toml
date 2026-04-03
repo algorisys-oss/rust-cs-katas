@@ -1,0 +1,23 @@
+[package]
+name = "kata-12-bytecode-vm"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-vm"
+path = "exercises/vm.rs"
+
+[[bin]]
+name = "sol-vm"
+path = "solutions/vm.rs"
+
+[[bin]]
+name = "ex-disassembler"
+path = "exercises/disassembler.rs"
+
+[[bin]]
+name = "sol-disassembler"
+path = "solutions/disassembler.rs"
