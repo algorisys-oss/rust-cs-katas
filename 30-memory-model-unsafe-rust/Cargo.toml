@@ -1,0 +1,39 @@
+[package]
+name = "kata-30-memory-model-unsafe-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-raw-pointers"
+path = "exercises/raw_pointers.rs"
+
+[[bin]]
+name = "sol-raw-pointers"
+path = "solutions/raw_pointers.rs"
+
+[[bin]]
+name = "ex-unsafe-abstractions"
+path = "exercises/unsafe_abstractions.rs"
+
+[[bin]]
+name = "sol-unsafe-abstractions"
+path = "solutions/unsafe_abstractions.rs"
+
+[[bin]]
+name = "ex-ffi-basics"
+path = "exercises/ffi_basics.rs"
+
+[[bin]]
+name = "sol-ffi-basics"
+path = "solutions/ffi_basics.rs"
+
+[[bin]]
+name = "ex-pin-basics"
+path = "exercises/pin_basics.rs"
+
+[[bin]]
+name = "sol-pin-basics"
+path = "solutions/pin_basics.rs"

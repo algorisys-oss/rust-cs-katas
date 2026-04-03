@@ -1,0 +1,23 @@
+[package]
+name = "kata-25-build-parsing-sql-engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-sql-tokenizer"
+path = "exercises/tokenizer.rs"
+
+[[bin]]
+name = "sol-sql-tokenizer"
+path = "solutions/tokenizer.rs"
+
+[[bin]]
+name = "ex-eval"
+path = "exercises/eval.rs"
+
+[[bin]]
+name = "sol-eval"
+path = "solutions/eval.rs"

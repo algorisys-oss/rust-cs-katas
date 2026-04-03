@@ -1,0 +1,23 @@
+[package]
+name = "kata-28-git-internals"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-sha1"
+path = "exercises/sha1.rs"
+
+[[bin]]
+name = "sol-sha1"
+path = "solutions/sha1.rs"
+
+[[bin]]
+name = "ex-objects"
+path = "exercises/objects.rs"
+
+[[bin]]
+name = "sol-objects"
+path = "solutions/objects.rs"

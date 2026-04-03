@@ -1,0 +1,23 @@
+[package]
+name = "kata-32-encryption-security"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-ciphers"
+path = "exercises/ciphers.rs"
+
+[[bin]]
+name = "sol-ciphers"
+path = "solutions/ciphers.rs"
+
+[[bin]]
+name = "ex-rsa-mini"
+path = "exercises/rsa_mini.rs"
+
+[[bin]]
+name = "sol-rsa-mini"
+path = "solutions/rsa_mini.rs"

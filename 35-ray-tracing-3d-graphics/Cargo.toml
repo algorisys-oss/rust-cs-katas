@@ -1,0 +1,23 @@
+[package]
+name = "kata-35-ray-tracing-3d-graphics"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-vec3"
+path = "exercises/vec3.rs"
+
+[[bin]]
+name = "sol-vec3"
+path = "solutions/vec3.rs"
+
+[[bin]]
+name = "ex-raytracer"
+path = "exercises/raytracer.rs"
+
+[[bin]]
+name = "sol-raytracer"
+path = "solutions/raytracer.rs"

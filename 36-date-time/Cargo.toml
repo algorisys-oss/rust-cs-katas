@@ -1,0 +1,15 @@
+[package]
+name = "kata-36-date-time"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-datetime"
+path = "exercises/datetime.rs"
+
+[[bin]]
+name = "sol-datetime"
+path = "solutions/datetime.rs"

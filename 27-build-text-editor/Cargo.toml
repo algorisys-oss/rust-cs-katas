@@ -1,0 +1,23 @@
+[package]
+name = "kata-27-build-text-editor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-gap-buffer"
+path = "exercises/gap_buffer.rs"
+
+[[bin]]
+name = "sol-gap-buffer"
+path = "solutions/gap_buffer.rs"
+
+[[bin]]
+name = "ex-editor"
+path = "exercises/editor.rs"
+
+[[bin]]
+name = "sol-editor"
+path = "solutions/editor.rs"

@@ -1,0 +1,31 @@
+[package]
+name = "kata-26-text-unicode-encoding"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-utf8"
+path = "exercises/utf8.rs"
+
+[[bin]]
+name = "sol-utf8"
+path = "solutions/utf8.rs"
+
+[[bin]]
+name = "ex-charcount"
+path = "exercises/charcount.rs"
+
+[[bin]]
+name = "sol-charcount"
+path = "solutions/charcount.rs"
+
+[[bin]]
+name = "ex-text-stats"
+path = "exercises/text_stats.rs"
+
+[[bin]]
+name = "sol-text-stats"
+path = "solutions/text_stats.rs"

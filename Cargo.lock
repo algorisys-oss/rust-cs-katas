@@ -171,5 +171,110 @@ dependencies = [
 ]
 
 [[package]]
+name = "kata-24-build-database"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-25-build-parsing-sql-engine"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-26-text-unicode-encoding"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-27-build-text-editor"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-28-git-internals"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-29-graphs"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-30-memory-model-unsafe-rust"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-31-macros-build-system"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-32-encryption-security"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-33-graphics-programming"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-34-image-manipulation-effects"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-35-ray-tracing-3d-graphics"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-36-date-time"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-37-machine-learning"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
+name = "kata-38-capstone-project"
+version = "0.1.0"
+dependencies = [
+ "kata-harness",
+]
+
+[[package]]
 name = "kata-harness"
 version = "0.1.0"

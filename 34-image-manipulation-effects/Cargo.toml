@@ -1,0 +1,15 @@
+[package]
+name = "kata-34-image-manipulation-effects"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-image-ops"
+path = "exercises/image_ops.rs"
+
+[[bin]]
+name = "sol-image-ops"
+path = "solutions/image_ops.rs"

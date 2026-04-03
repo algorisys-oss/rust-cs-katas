@@ -1,0 +1,23 @@
+[package]
+name = "kata-37-machine-learning"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-matrix"
+path = "exercises/matrix.rs"
+
+[[bin]]
+name = "sol-matrix"
+path = "solutions/matrix.rs"
+
+[[bin]]
+name = "ex-neural-net"
+path = "exercises/neural_net.rs"
+
+[[bin]]
+name = "sol-neural-net"
+path = "solutions/neural_net.rs"

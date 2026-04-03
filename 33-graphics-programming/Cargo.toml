@@ -1,0 +1,31 @@
+[package]
+name = "kata-33-graphics-programming"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-ppm"
+path = "exercises/ppm.rs"
+
+[[bin]]
+name = "sol-ppm"
+path = "solutions/ppm.rs"
+
+[[bin]]
+name = "ex-shapes"
+path = "exercises/shapes.rs"
+
+[[bin]]
+name = "sol-shapes"
+path = "solutions/shapes.rs"
+
+[[bin]]
+name = "ex-mandelbrot"
+path = "exercises/mandelbrot.rs"
+
+[[bin]]
+name = "sol-mandelbrot"
+path = "solutions/mandelbrot.rs"

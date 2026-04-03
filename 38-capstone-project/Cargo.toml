@@ -1,0 +1,15 @@
+[package]
+name = "kata-38-capstone-project"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-mini-shell"
+path = "exercises/mini_shell.rs"
+
+[[bin]]
+name = "sol-mini-shell"
+path = "solutions/mini_shell.rs"

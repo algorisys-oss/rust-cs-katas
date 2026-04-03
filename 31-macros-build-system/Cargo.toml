@@ -1,0 +1,31 @@
+[package]
+name = "kata-31-macros-build-system"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-declarative-macros"
+path = "exercises/declarative_macros.rs"
+
+[[bin]]
+name = "sol-declarative-macros"
+path = "solutions/declarative_macros.rs"
+
+[[bin]]
+name = "ex-derive-basics"
+path = "exercises/derive_basics.rs"
+
+[[bin]]
+name = "sol-derive-basics"
+path = "solutions/derive_basics.rs"
+
+[[bin]]
+name = "ex-cfg-features"
+path = "exercises/cfg_features.rs"
+
+[[bin]]
+name = "sol-cfg-features"
+path = "solutions/cfg_features.rs"

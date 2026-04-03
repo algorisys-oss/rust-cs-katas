@@ -1,0 +1,31 @@
+[package]
+name = "kata-29-graphs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-graph"
+path = "exercises/graph.rs"
+
+[[bin]]
+name = "sol-graph"
+path = "solutions/graph.rs"
+
+[[bin]]
+name = "ex-topo-sort"
+path = "exercises/topo_sort.rs"
+
+[[bin]]
+name = "sol-topo-sort"
+path = "solutions/topo_sort.rs"
+
+[[bin]]
+name = "ex-maze"
+path = "exercises/maze.rs"
+
+[[bin]]
+name = "sol-maze"
+path = "solutions/maze.rs"

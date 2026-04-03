@@ -1,0 +1,23 @@
+[package]
+name = "kata-24-build-database"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+kata-harness = { path = "../kata-harness" }
+
+[[bin]]
+name = "ex-kvstore"
+path = "exercises/kvstore.rs"
+
+[[bin]]
+name = "sol-kvstore"
+path = "solutions/kvstore.rs"
+
+[[bin]]
+name = "ex-btree"
+path = "exercises/btree.rs"
+
+[[bin]]
+name = "sol-btree"
+path = "solutions/btree.rs"
